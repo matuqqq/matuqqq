@@ -9,8 +9,9 @@
   <a href="mailto:mateoivanmoreira@gmail.com"><img src="https://img.shields.io/badge/Email-d9ff4f?style=for-the-badge&logo=gmail&logoColor=0c0f0d" alt="Email" /></a>
 </div>
 
-<br />
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=matuqqq&theme=0)](https://git-wrapped.com/profiles/matuqqq)
 
+<br />
 ## Sobre mí
 
 Soy un Product Engineer argentino, actualmente **PM & Tech Lead en SenyDrop**. Me muevo entre la estrategia de producto y la implementación: priorizo, diseño soluciones, acompaño al equipo y construyo software full stack.
